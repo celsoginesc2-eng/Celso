@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Alyzel! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background"></div>
+    
+    <div class="container">
+        <!-- Floating Stickers -->
+        <div class="stickers">
+            <div class="sticker sticker-1">🎂</div>
+            <div class="sticker sticker-2">🎈</div>
+            <div class="sticker sticker-3">🎀</div>
+            <div class="sticker sticker-4">⭐</div>
+            <div class="sticker sticker-5">💝</div>
+            <div class="sticker sticker-6">🌸</div>
+            <div class="sticker sticker-7">✨</div>
+            <div class="sticker sticker-8">🎁</div>
+            <div class="sticker sticker-9">💕</div>
+            <div class="sticker sticker-10">🌈</div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <h1 class="title">Happy Birthday Alyzel! 🎉</h1>
+            
+            <div class="confetti" id="confetti"></div>
+            
+            <div class="message-section">
+                <p class="intro-text">Click the gift below to unlock a special message for you! 💝</p>
+                
+                <!-- Locked Message Box -->
+                <div class="locked-box" id="lockedBox">
+                    <div class="lock-icon">🔒</div>
+                    <p class="lock-text">Secret Message</p>
+                    <button class="unlock-btn" onclick="openPasswordModal()">Unlock</button>
+                </div>
+
+                <!-- Unlocked Message Box -->
+                <div class="unlocked-box hidden" id="unlockedBox">
+                    <div class="unlock-icon">🔓</div>
+                    <p class="special-message">
+                        Hi love, I'm sorry if this website is not up to standard but I tried my best and I wish you the happiest birthday. You're the first girl that I have EVER put this much effort into. I hope this doesn't go down the drain again. Happy birthday and I love you❤
+                    </p>
+                    <button class="lock-btn" onclick="lockMessage()">Lock Again</button>
+                </div>
+            </div>
+
+            <!-- Interactive Buttons -->
+            <div class="button-group">
+                <button class="btn btn-primary" onclick="triggerConfetti()">🎊 Celebrate!</button>
+                <button class="btn btn-secondary" onclick="playMusic()">🎵 Play Music</button>
+                <button class="btn btn-tertiary" onclick="createHeart()">💖 Send Love</button>
+            </div>
+
+            <!-- Wishes Section -->
+            <div class="wishes-section">
+                <h2>Special Wishes for Your Day:</h2>
+                <div class="wishes-grid">
+                    <div class="wish-card">
+                        <span class="wish-emoji">😊</span>
+                        <p>May your day be filled with joy and laughter!</p>
+                    </div>
+                    <div class="wish-card">
+                        <span class="wish-emoji">💫</span>
+                        <p>You deserve all the happiness in the world!</p>
+                    </div>
+                    <div class="wish-card">
+                        <span class="wish-emoji">🌟</span>
+                        <p>Another year older, another year more beautiful!</p>
+                    </div>
+                    <div class="wish-card">
+                        <span class="wish-emoji">🎈</span>
+                        <p>Thank you for being you every single day!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Password Modal -->
+    <div class="modal hidden" id="passwordModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closePasswordModal()">✕</button>
+            <h2>Enter Passcode</h2>
+            <input type="password" id="passwordInput" class="password-input" placeholder="Enter passcode" maxlength="6">
+            <p class="error-message hidden" id="errorMessage">❌ Wrong passcode, try again!</p>
+            <button class="modal-btn" onclick="checkPassword()">Unlock</button>
+            <p class="hint-text">💡 Hint: Think of a special date...</p>
+        </div>
+    </div>
+
+    <!-- Audio Element for Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="https://assets.mixkit.co/active_storage/musics/2019-11-22/3080-preview.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
